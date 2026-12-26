@@ -1,0 +1,21 @@
+# Robin Barber Studio — Barbería en Torrevieja
+
+Propuesta de web creada por GEOS Digital (https://cristian-cardona-dev.github.io/iniciativa-digital/) para Robin Barber Studio. No es todavía su web oficial.
+
+## Datos
+- Dirección: Calle Orihuela 31, 03181 Torrevieja (Alicante, España)
+- Instagram: https://www.instagram.com/robin_barberstudio_barberia/
+- Reserva online: https://robinbarberstudio.booksy.com/a
+- Barberos: Robin y Yordi
+- Valoración: 5,0 en Booksy con 123 reseñas
+- Horario: lunes a viernes 10:00-14:00 y 16:00-20:00; sábado 10:00-17:00; domingo cerrado
+
+## Servicios y precios
+- Corte: 15,00 € (30 min)
+- Corte + Barba: 20,00 € (50 min)
+- Corte + Lavado: 17,00 € (40 min)
+- Corte Niño (hasta 10 años): 12,00 €
+- Rapado con máquina: 10,00 €
+- Tinte: desde 30,00 €
+- Tinte Platinado (especialidad): 55,00 €
+- Depilación cera nariz/orejas: 5,00 €
