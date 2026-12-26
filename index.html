@@ -8,7 +8,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Robin Barber Studio · Barbería en Torrevieja">
 <meta property="og:description" content="Cortes, barba y platinado en Calle Orihuela 31, Torrevieja. Reserva online en Booksy.">
-<meta property="og:image" content="hero-platinado.svg">
+<meta property="og:image" content="hero-cortando.svg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="logo.svg">
 <script type="application/ld+json">
@@ -37,8 +37,8 @@ header nav a:hover{color:var(--dorado)}
 .btn.ghost{background:transparent;color:var(--crema);border-color:var(--crema)}
 .btn.ghost:hover{border-color:var(--dorado);color:var(--dorado)}
 header .btn{padding:.55rem 1.15rem}
-.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;overflow:hidden;background:var(--negro)}
-.hero-img{position:absolute;inset:-3% 0;width:100%;height:106%;object-fit:cover;object-position:58% 18%}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:var(--negro)}
+.hero-img{position:absolute;inset:-3% 0;width:100%;height:106%;object-fit:cover;object-position:62% 38%}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,16,12,.15),rgba(20,16,12,.82) 78%)}
 .hero-content{position:relative;z-index:2;color:var(--crema);padding:8vh 5vw;max-width:820px}
 .hero .kicker{font-family:Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--dorado);font-size:.85rem;margin-bottom:1rem}
@@ -89,7 +89,8 @@ footer a{color:var(--dorado);text-decoration:none}
   header nav{display:none}
   .servicios,.dos,.ubicacion{grid-template-columns:1fr}
   .galeria{grid-template-columns:1fr 1fr}
-  .hero{min-height:78vh}
+  .hero{min-height:92svh}
+  .hero-img{object-position:66% 38%}
   body{padding-bottom:64px}
   .barra-movil{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:30;background:var(--negro)}
   .barra-movil a{flex:1;text-align:center;padding:1rem .4rem;color:var(--crema);text-decoration:none;font-family:Arial,sans-serif;font-weight:bold}
@@ -109,7 +110,7 @@ footer a{color:var(--dorado);text-decoration:none}
 </header>
 
 <section class="hero" aria-label="Robin Barber Studio">
-  <img class="hero-img" data-parallax="0.08" src="hero-platinado.svg" srcset="hero-platinado-720.svg 720w, hero-platinado.svg 1080w" sizes="100vw" alt="Corte con tinte platinado y degradado impecable de Robin Barber Studio en Torrevieja">
+  <img class="hero-img" data-parallax="0.05" src="hero-cortando.svg" srcset="hero-cortando-960.svg 960w, hero-cortando.svg 1824w" sizes="100vw" alt="Barbero de Robin Barber Studio cortando el pelo a un cliente en el estudio de Torrevieja">
   <div class="hero-content" data-parallax="-0.05">
     <p class="kicker">Barbería · Torrevieja</p>
     <h1>Robin Barber Studio</h1>
@@ -142,13 +143,12 @@ footer a{color:var(--dorado);text-decoration:none}
   </div>
 </div></section>
 
-<section id="nosotros" class="alt"><div class="wrap dos">
-  <img src="estudio.svg" alt="Interior de Robin Barber Studio con sillones de barbería y el barbero trabajando" loading="lazy">
+<section id="nosotros" class="alt"><div class="wrap" style="max-width:760px;text-align:center">
   <div>
     <p class="kicker">El estudio</p>
     <h2>Robin y Yordi, en Calle Orihuela</h2>
     <p>Dos barberos, un estudio en el centro de Torrevieja y una obsesión: que salgas mirándote en cada escaparate. Degradados, diseños, barba perfilada y platinados que se ven en nuestro Instagram tal cual salen del sillón.</p>
-    <div class="equipo"><span>Robin · Barbero</span><span>Yordi · Barbero</span><span>5,0 en Booksy</span></div>
+    <div class="equipo" style="justify-content:center"><span>Robin · Barbero</span><span>Yordi · Barbero</span><span>5,0 en Booksy</span></div>
   </div>
 </div></section>
 
@@ -157,12 +157,12 @@ footer a{color:var(--dorado);text-decoration:none}
   <h2>Trabajos reales, sin filtros de catálogo</h2>
   <p class="intro">Fotos de nuestro Instagram: clientes reales, cortes reales.</p>
   <div class="galeria">
-    <figure><img src="degradado.svg" alt="Degradado con textura y barba perfilada en Robin Barber Studio" loading="lazy"></figure>
     <figure><img src="platinado.svg" alt="Tinte platinado con degradado, especialidad de Robin Barber Studio" loading="lazy"></figure>
-    <figure><img src="estudio.svg" alt="Barbero trabajando en el estudio de Calle Orihuela, Torrevieja" loading="lazy"></figure>
+    <figure><img src="degradado.svg" alt="Degradado con textura y barba perfilada en Robin Barber Studio" loading="lazy"></figure>
     <figure><img src="rizado.svg" alt="Corte rizado con degradado suave en cliente joven" loading="lazy"></figure>
     <figure><img src="diseno.svg" alt="Diseño con línea afeitada en degradado infantil" loading="lazy"></figure>
-    <figure><img src="barba.svg" alt="Barba larga y pelo ondulado de perfil en el sillón" loading="lazy"></figure>
+    <figure><img src="perfilado.svg" alt="Perfilado de barba profesional con navaja en Robin Barber Studio" loading="lazy"></figure>
+    <figure style="background:#111"><img src="logo.svg" alt="Logo de Robin Barber Studio, bigote dorado sobre fondo negro" loading="lazy" style="object-fit:contain"></figure>
   </div>
   <p class="nota">Más trabajos cada semana en <a href="https://www.instagram.com/robin_barberstudio_barberia/">@robin_barberstudio_barberia</a>.</p>
 </div></section>
